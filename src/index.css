@@ -1,0 +1,41 @@
+@import "tailwindcss";
+
+@font-face {
+  font-family: RobotoCondensed-Regular;
+  src: url('./Assets/Fonts/RobotoCondensed-Regular.ttf');
+}
+
+@theme {
+  --font-roboto: RobotoCondensed-Regular, "sans-serif";
+}
+
+body, html {
+  margin: 0;
+  padding: 0;
+}
+
+
+
+@keyframes wave-slide {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+.animate-wave {
+  animation: wave-slide 10s linear infinite;
+}
+
+.slick-prev:before,
+.slick-next:before {
+  color: blue !important;
+  font-size: 35px !important;
+  
+}
+
+
+
+
